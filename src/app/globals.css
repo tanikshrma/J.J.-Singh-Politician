@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-heading: var(--font-manrope), var(--font-hindi), var(--font-punjabi), system-ui, sans-serif;
+  --font-sans: var(--font-inter), var(--font-hindi), var(--font-punjabi), system-ui, sans-serif;
+  --color-congress-saffron: #F16A21;
+  --color-congress-green: #0F8A3B;
+  --color-congress-forest: #0B4F24;
+  --color-congress-dark: #072E16;
+  --color-ivory: #F9F8F5;
+  --color-ink: #161A1D;
+  --color-muted: #5A626A;
+  --color-hairline: #E4E6E8;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+html[data-lang="hi"] {
+  font-family: var(--font-hindi), var(--font-inter), system-ui, sans-serif;
+}
+
+html[data-lang="pa"] {
+  font-family: var(--font-punjabi), var(--font-inter), system-ui, sans-serif;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-manrope), var(--font-hindi), var(--font-punjabi), system-ui, sans-serif;
+}
+
+html[data-lang="hi"] h1,
+html[data-lang="hi"] h2,
+html[data-lang="hi"] h3,
+html[data-lang="hi"] .font-heading {
+  font-family: var(--font-hindi), var(--font-manrope), system-ui, sans-serif;
+}
+
+html[data-lang="pa"] h1,
+html[data-lang="pa"] h2,
+html[data-lang="pa"] h3,
+html[data-lang="pa"] .font-heading {
+  font-family: var(--font-punjabi), var(--font-manrope), system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
